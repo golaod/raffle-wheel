@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap');
+
+/* every colour in the app comes from one of these; the theme toggle flips only the .light class */
+:root {
+  --rw-page-bg: #12151c;
+  --rw-ink: #12151c;
+  --rw-panel: #1b1f2a;
+  --rw-paper: #f5f1e8;
+  --rw-muted: #8a90a2;
+  --rw-gold: #e3b341;
+  --rw-gold-dim: #8a6d1f;
+  --rw-flag-red: #d64545;
+  --rw-line: rgba(245, 241, 232, 0.12);
+  --rw-btn-bg: #242b3a;
+  --rw-btn-bg-hover: #2a3244;
+  --rw-danger-bg: #2a1a1c;
+  --rw-danger-bg-hover: #3a1f22;
+  --rw-danger-border: #5a2a2e;
+  --rw-danger-text: #f2b8bb;
+  --rw-hub-a: #2d3548;
+  --rw-hub-b: #171b26;
+  --rw-warn: #f0c96b;
+  --rw-overlay: rgba(10, 12, 17, 0.72);
+  --rw-scrollbar: rgba(245, 241, 232, 0.12);
+}
+
+.light {
+  --rw-page-bg: #f6f1e6;
+  --rw-ink: #efe8d8;
+  --rw-panel: #fffdf8;
+  --rw-paper: #211d16;
+  --rw-muted: #766f5e;
+  --rw-gold: #a9720f;
+  --rw-gold-dim: #c9a869;
+  --rw-flag-red: #b6392f;
+  --rw-line: rgba(33, 29, 22, 0.14);
+  --rw-btn-bg: #efe6d2;
+  --rw-btn-bg-hover: #e6dabf;
+  --rw-danger-bg: #fbeae7;
+  --rw-danger-bg-hover: #f6ddd7;
+  --rw-danger-border: #eab6ac;
+  --rw-danger-text: #9c2f26;
+  --rw-hub-a: #ffffff;
+  --rw-hub-b: #f0e7d2;
+  --rw-warn: #92650f;
+  --rw-overlay: rgba(60, 50, 30, 0.35);
+  --rw-scrollbar: rgba(33, 29, 22, 0.16);
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    @apply text-paper font-body antialiased;
+    background: var(--rw-page-bg);
+  }
+  :root:not(.light) body {
+    background:
+      radial-gradient(1100px 600px at 85% -10%, #232a3a 0%, transparent 60%),
+      radial-gradient(900px 500px at -10% 110%, #241c22 0%, transparent 55%),
+      var(--rw-page-bg);
+  }
+  #app {
+    height: 100%;
+  }
+}
+
+@layer components {
+  .ticket {
+    @apply bg-panel border border-line rounded-2xl shadow-ticket overflow-hidden;
+  }
+
+  .scroll-thin {
+    scrollbar-width: thin;
+  }
+  .scroll-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scroll-thin::-webkit-scrollbar-thumb {
+    background: var(--rw-scrollbar);
+    border-radius: 6px;
+  }
+
+  .rw-checkbox {
+    @apply appearance-none w-[17px] h-[17px] rounded-[5px] border-[1.5px] border-line bg-ink grid place-content-center cursor-pointer shrink-0 checked:bg-gold checked:border-gold;
+  }
+  .rw-checkbox::after {
+    content: '';
+    width: 5px;
+    height: 9px;
+    border: solid transparent;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg) translate(-1px, -1px);
+  }
+  .rw-checkbox:checked::after {
+    /* always a dark mark on the gold fill, independent of theme */
+    border-color: #171b26;
+  }
+
+  /* deliberately styled unlike .rw-checkbox so it doesn't read as a clickable control */
+  .rw-indicator {
+    @apply w-[17px] h-[17px] rounded-[5px] border-[1.5px] border-line bg-ink grid place-content-center shrink-0;
+    opacity: 0.7;
+  }
+  .rw-indicator::after {
+    content: '';
+    width: 5px;
+    height: 9px;
+    border: solid transparent;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg) translate(-1px, -1px);
+    opacity: 0;
+  }
+  .rw-indicator.is-on {
+    @apply border-goldDim;
+    background: color-mix(in srgb, var(--rw-gold) 18%, transparent);
+    opacity: 1;
+  }
+  .rw-indicator.is-on::after {
+    border-color: var(--rw-gold);
+    opacity: 1;
+  }
+
+  .rw-slider {
+    @apply appearance-none h-1.5 rounded-full bg-ink border border-line cursor-pointer outline-none;
+  }
+  .rw-slider::-webkit-slider-thumb {
+    @apply appearance-none w-4 h-4 rounded-full bg-gold cursor-pointer;
+    border: 2px solid var(--rw-panel);
+  }
+  .rw-slider::-moz-range-thumb {
+    @apply w-4 h-4 rounded-full bg-gold cursor-pointer border-0;
+  }
+
+  .rw-color {
+    padding: 2px;
+  }
+  .rw-color::-webkit-color-swatch-wrapper {
+    padding: 0;
+  }
+  .rw-color::-webkit-color-swatch {
+    border: none;
+    border-radius: 5px;
+  }
+  .rw-color::-moz-color-swatch {
+    border: none;
+    border-radius: 5px;
+  }
+}
+
+@keyframes confetti-fall-a {
+  to {
+    transform: translateY(105vh) rotate(var(--rot));
+    opacity: 0.15;
+  }
+}
+@keyframes confetti-fall-b {
+  to {
+    transform: translateY(105vh) translateX(30px) rotate(var(--rot));
+    opacity: 0.15;
+  }
+}

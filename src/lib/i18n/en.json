@@ -1,0 +1,185 @@
+{
+  "app": {
+    "title": "Raffle Wheel"
+  },
+  "nav": {
+    "tabs": { "label": "Tabs" },
+    "tab": {
+      "untitled": "Untitled Tab",
+      "rename": { "title": "Rename tab" },
+      "delete": { "title": "Delete tab" },
+      "add": { "title": "New tab" },
+      "confirm-delete": "Delete the \"{name}\" tab and its wheels? This can't be undone."
+    },
+    "spin-all": {
+      "label": "Spin all",
+      "title": "Spin every wheel in this tab",
+      "spinning": "Spinning…"
+    },
+    "sidebar": { "open": { "title": "Open sidebar" }, "title": "Sidebar" },
+    "theme": { "title": "Toggle light / dark theme" }
+  },
+  "sidebar": {
+    "close": { "title": "Close sidebar" },
+    "collapse": { "title": "Collapse sidebar" },
+    "resize": { "title": "Drag to resize the sidebar" },
+    "pane": {
+      "wheel": { "title": "Wheel" },
+      "tab": { "title": "Tab" },
+      "presets": { "title": "Presets" },
+      "history": { "title": "History" },
+      "settings": { "title": "Settings" }
+    }
+  },
+  "wheel": {
+    "untitled": "Untitled Wheel",
+    "pick-one": "Pick a wheel to edit",
+    "section": {
+      "general": "Wheel",
+      "options": "Options",
+      "arrange": "Arrange",
+      "appearance": "Appearance",
+      "sound": "Sound",
+      "animation": "Animation"
+    },
+    "name": { "label": "Name", "placeholder": "Untitled Wheel" },
+    "setting": {
+      "overridden": "Overridden — this wheel uses its own value here",
+      "global": "Using the global default",
+      "reset": "Reset to the global default",
+      "column-header": "Override",
+      "column-hint": "Checked means this wheel overrides the global value below. Change a value to override it, or use ↺ to reset it back to the global default."
+    },
+    "options": {
+      "label": "Options — one per line",
+      "placeholder": "Alice\nBob\nCharlie ×3\n# Dana (hidden)",
+      "count": "{count} on the wheel",
+      "hint": "\"Name ×3\" weights an entry. A \"#\" prefix hides it from the wheel.",
+      "advanced": { "label": "Advanced mode", "hint": "Edit weight, colour, order and visibility per option." },
+      "weight": { "label": "Weight", "share": "{percent}% chance" },
+      "color": { "label": "Colour" },
+      "visible": { "title": "Hide / show option" },
+      "move-up": { "title": "Move up" },
+      "move-down": { "title": "Move down" },
+      "delete": { "title": "Delete option" },
+      "add": { "label": "Add option" },
+      "empty": "No options yet.",
+      "weights-ignored": "Weights ignored above {cap} total slices — each option counted once instead."
+    },
+    "sort": { "asc": "Sort A→Z", "desc": "Sort Z→A" },
+    "shuffle": { "label": "Shuffle" },
+    "clear": { "label": "Clear options" },
+    "generate": { "label": "Generate 1,000 names" },
+    "arrow": {
+      "label": "Arrow position",
+      "top": "Top",
+      "right": "Right",
+      "bottom": "Bottom",
+      "left": "Left"
+    },
+    "delete": { "title": "Remove wheel", "confirm": "Remove the \"{name}\" wheel? This can't be undone." }
+  },
+  "tab": {
+    "section": { "general": "Tab", "wheels": "Wheels" },
+    "name": { "label": "Name", "placeholder": "Untitled Tab" },
+    "add-wheel": { "label": "Add wheel" },
+    "select": { "title": "Edit this wheel" },
+    "move-up": { "title": "Move wheel up" },
+    "move-down": { "title": "Move wheel down" },
+    "drag": { "title": "Drag to reorder" },
+    "limit": "A tab holds up to {max} wheels. Drag a row, or use the arrows, to reorder them.",
+    "empty": "No wheels in this tab yet."
+  },
+  "presets": {
+    "section": { "save": "Save", "saved": "Saved presets" },
+    "save-tab": { "label": "Save this whole tab" },
+    "save-wheel": { "label": "Save wheel" },
+    "save-this": { "label": "Save as preset" },
+    "save-this-tab": { "label": "Save tab as preset" },
+    "saved": "Saved \"{name}\" as a preset.",
+    "which-wheel": { "label": "Wheel to save" },
+    "name": {
+      "label": "Preset name",
+      "placeholder": "My preset",
+      "hint": "Leave blank to use the tab or wheel's own name."
+    },
+    "kind": { "tab": "Tab", "wheel": "Wheel" },
+    "restore": { "title": "Restore preset" },
+    "delete": { "title": "Delete preset", "confirm": "Delete the \"{name}\" preset?" },
+    "empty": "No presets saved yet.",
+    "restored-tab": "Restored \"{name}\" as a new tab.",
+    "restored-wheel": "Added \"{name}\" to the current tab."
+  },
+  "history": {
+    "section": { "list": "Winners" },
+    "empty": "No spins yet.",
+    "clear": { "label": "Clear history", "confirm": "Clear the winner history?" }
+  },
+  "settings": {
+    "section": {
+      "appearance": "Appearance",
+      "spin": "Spin & animation",
+      "sound": "Sound",
+      "background": "Wheel background",
+      "language": "Language",
+      "data": "Data"
+    },
+    "global-hint": "These apply to every wheel unless a wheel overrides them.",
+    "show-labels": { "label": "Show names on the wheel", "hint": "May feel slower with very large lists." },
+    "remove-winner": { "label": "Remove the winner after each spin" },
+    "confetti": { "label": "Confetti on win", "hint": "Page-wide effect, so it isn't per wheel." },
+    "theme": { "label": "Theme", "system": "System", "light": "Light", "dark": "Dark" },
+    "arrow-default": { "label": "Arrow position" },
+    "duration": { "label": "Spin length" },
+    "turns": { "label": "Spin speed", "hint": "How many full turns the wheel makes." },
+    "spin-sound": { "label": "Spin sound" },
+    "win-sound": { "label": "Win sound" },
+    "volume": { "label": "Volume" },
+    "sound": {
+      "none": "None",
+      "tick": "Tick",
+      "click": "Click",
+      "beep": "Beep",
+      "chime": "Chime",
+      "fanfare": "Fanfare",
+      "ding": "Ding",
+      "custom": "Custom…",
+      "preview": "Preview this sound",
+      "choose": { "label": "Choose sound" },
+      "replace": { "label": "Replace sound" },
+      "remove": { "label": "Remove sound" },
+      "too-large": "That file is too large to store. Try a shorter or more compressed clip.",
+      "failed": "That file couldn't be read as audio.",
+      "size": "Stored at {size}."
+    },
+    "background": {
+      "label": "Wheel face",
+      "hint": "A colour or image replaces the coloured slices — only the dividing lines are drawn on top.",
+      "kind": { "none": "Coloured slices", "color": "Solid colour", "image": "Image" },
+      "choose": { "label": "Choose image" },
+      "replace": { "label": "Replace image" },
+      "remove": { "label": "Remove image" },
+      "too-large": "That image is too large to store even after shrinking. Try a smaller or simpler one.",
+      "failed": "That file couldn't be read as an image.",
+      "size": "Stored at {size}."
+    },
+    "language": { "label": "Interface language", "en": "English" },
+    "export": { "label": "Export to file", "hint": "Downloads tabs, wheels, presets, images and settings as JSON." },
+    "import": {
+      "label": "Import from file",
+      "confirm": "Replace everything in this browser with the imported file?",
+      "failed": "That file couldn't be read as a Raffle Wheel export."
+    },
+    "reset": { "label": "Reset everything", "confirm": "This clears every wheel, tab, preset, winner and setting in this browser. Continue?" },
+    "storage-blocked": "This browser session can't save — your wheels and settings won't be kept after you close the tab."
+  },
+  "results": {
+    "one": "And the winner is",
+    "many": "And the winners are",
+    "dismiss": { "label": "Nice — keep going" }
+  },
+  "a11y": {
+    "winner-announced": "Winner on {wheel}: {name}",
+    "spin": { "label": "Spin" }
+  }
+}
